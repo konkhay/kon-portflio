@@ -1,0 +1,11 @@
+:root {
+  --nav-height: 64px; /* set this to your Navbar's height */
+}
+
+.app-content {
+  padding-top: var(--nav-height);
+}
+
+.hero-test {
+  min-height: calc(100vh - var(--nav-height));
+}

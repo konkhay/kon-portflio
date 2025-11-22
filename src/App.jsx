@@ -1,6 +1,7 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
+import Navbar from './compoment/Navbar';
+import Hero from './compoment/Hero';
+
 import './App.css'
 
 function App() {
@@ -8,10 +9,14 @@ function App() {
 
   return (
     <>
-      <div className=' text-red-400 text-3xl font-bold underline '>hello</div>
+      
+        <Navbar/>
+        <main className='app-content'>
+            <Hero/>
+        </main>
         
     </>
-  )
+  );
 }
 
 export default App
